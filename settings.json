@@ -6,7 +6,7 @@
     "type": "mojang"
   },
   "server": {
-    "ip": "ImmoPvP.aternos.m",
+    "ip": "ImmoPvP.aternos.me",
     "port": 36342,
     "version": "1.21.1",
     "try-creative": false
