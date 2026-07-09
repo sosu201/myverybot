@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "ImmoPvP.aternos.me",
-    "port": 25565,
+    "port": 36342,
     "version": "1.21.4",
     "try-creative": false
   },
