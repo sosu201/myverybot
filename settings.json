@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "imthebabapiro",
     "password": "",
-    "type": "mojang"
+    "type": "offline"
   },
   "server": {
     "ip": "ImmoPvP.aternos.me",
